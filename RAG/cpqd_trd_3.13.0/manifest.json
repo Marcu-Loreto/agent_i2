@@ -1,0 +1,205 @@
+{
+  "seeds": [
+    "https://speechweb.cpqd.com.br/trd/docs/3.13.0/overview.html"
+  ],
+  "scope": "prefix",
+  "total": 24,
+  "saved": 24,
+  "skipped": 0,
+  "errors": 0,
+  "markdownify": true,
+  "pages": [
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/overview.html",
+      "title": "Visão Geral do Produto — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/overview.md",
+      "depth": 0,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/audio_formats.html",
+      "title": "Formatos de áudio suportados — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/audio_formats.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/storage_policy.html",
+      "title": "Política de Armazenamento de Áudios e Transcrições — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/storage_policy.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/install_guide/index.html",
+      "title": "Instalação — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/install_guide/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/index.html",
+      "title": "Transcrição de Diálogos — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/get_started/index.html",
+      "title": "Guia de Usuário — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/get_started/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/diar_overview.html",
+      "title": "Diarização de Locutor — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/diar_overview.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/models.html",
+      "title": "Modelos — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/models.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/index.html",
+      "title": "API REST — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/install_guide/requirements.html",
+      "title": "Requisitos para instalação — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/install_guide/requirements.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/install_guide/overview.html",
+      "title": "Componentes principais — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/install_guide/overview.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/install_guide/bucket.html",
+      "title": "Sistema de armazenamento de mídias — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/install_guide/bucket.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/release_notes.html",
+      "title": "Release Notes — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/release_notes.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/install_guide/install_procedure.html",
+      "title": "Instalação dos componentes — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/install_guide/install_procedure.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/api_metrics.html",
+      "title": "API de Métricas — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/api_metrics.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/api_webhook.html",
+      "title": "API de Webhook — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/api_webhook.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/api_v3.html",
+      "title": "API de controle do processo de transcrição — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/api_v3.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/diar_v2.html",
+      "title": "Parâmetros da Diarização de Locutor versão v2 — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/diar_v2.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/token.html",
+      "title": "Criação de Token de autenticação — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/token.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/index.html",
+      "title": "Configuração — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/index.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/how_to.html",
+      "title": "Como configurar — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/how_to.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/params.html",
+      "title": "Parâmetros — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/params.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/header_validation.html",
+      "title": "Cabeçalho de validação de requisição — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/header_validation.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/config/diar_v1.html",
+      "title": "Parâmetros da Diarização de Locutor versão v1 — Documentação Transcrição de Diálogos 3.13.0",
+      "file": "trd/docs/3.13.0/api_rest/config/diar_v1.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    }
+  ]
+}

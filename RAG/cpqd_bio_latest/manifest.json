@@ -1,0 +1,189 @@
+{
+  "seeds": [
+    "https://speechweb.cpqd.com.br/bio/docs/latest/source/index.html"
+  ],
+  "scope": "prefix",
+  "total": 22,
+  "saved": 22,
+  "skipped": 0,
+  "errors": 0,
+  "markdownify": true,
+  "pages": [
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/index.html",
+      "title": "CPQD Biometria de Voz — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/index.md",
+      "depth": 0,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/index.html",
+      "title": "Visão Geral — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/release_notes.html",
+      "title": "Release Notes — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/release_notes.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/faq.html",
+      "title": "Perguntas Frequentes — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/faq.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/token.html",
+      "title": "Autenticação via token — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/token.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/rest/index.html",
+      "title": "API REST — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/rest/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/grpc/index.html",
+      "title": "API gRPC — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/grpc/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/conceitos.html",
+      "title": "Conceitos — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/conceitos.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/mrcp/index.html",
+      "title": "API MRCP — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/mrcp/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/features.html",
+      "title": "Funcionalidades — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/features.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/prod_overview.html",
+      "title": "Biometria de voz — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/prod_overview.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/limit_factors.html",
+      "title": "Fatores Limitantes — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/limit_factors.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/acceptance_threshold.html",
+      "title": "Limiar de aceitação — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/acceptance_threshold.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/rest/verify.html",
+      "title": "POST rest/v3/verify — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/rest/verify.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/threshold_evaluation.html",
+      "title": "Ajuste de Limiar — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/threshold_evaluation.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/overview/lgpd.html",
+      "title": "Uso e Proteção de Dados — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/overview/lgpd.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/rest/enroll.html",
+      "title": "POST rest/v3/enroll — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/rest/enroll.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/grpc/enroll.html",
+      "title": "Enroll — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/grpc/enroll.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/grpc/verify.html",
+      "title": "Verify — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/grpc/verify.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/rest/messages.html",
+      "title": "Mensagens — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/rest/messages.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/grpc/enums.html",
+      "title": "Enumerações — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/grpc/enums.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/bio/docs/latest/source/programming/grpc/messages.html",
+      "title": "Mensagens — Documentação Biometria de Voz 4.1.0",
+      "file": "bio/docs/latest/source/programming/grpc/messages.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    }
+  ]
+}

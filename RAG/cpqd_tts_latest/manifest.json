@@ -1,0 +1,1406 @@
+{
+  "seeds": [
+    "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Index.html",
+    "https://speechweb.cpqd.com.br/tts/docs/latest/index.html"
+  ],
+  "scope": "prefix",
+  "total": 174,
+  "saved": 0,
+  "skipped": 172,
+  "errors": 2,
+  "markdownify": true,
+  "pages": [
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Index.html",
+      "title": "Visão geral — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Index.md",
+      "depth": 0,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/index.html",
+      "title": "Texto Fala — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/index.md",
+      "depth": 0,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Index.html",
+      "title": "",
+      "file": "",
+      "depth": 1,
+      "status": "error",
+      "detail": "HTTP 404"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Features.html",
+      "title": "Funcionalidades — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Features.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Scenarios.html",
+      "title": "Cenários de uso — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Scenarios.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Architecture.html",
+      "title": "Arquitetura — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Architecture.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ReleaseNotes.html",
+      "title": "Release Notes — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ReleaseNotes.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Services.html",
+      "title": "Serviços oferecidos pelo CPQD — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Services.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Premios.html",
+      "title": "Premiações e conquistas — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Premios.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Overview/Voices.html",
+      "title": "Vozes disponíveis — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Overview/Voices.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Installation/Index.html",
+      "title": "Procedimento de instalação — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Installation/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Requirements.html",
+      "title": "Requisitos de sistema — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Requirements.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/LoadBalancer.html",
+      "title": "Balanceamento de carga — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/LoadBalancer.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Configuration.html",
+      "title": "Configuração — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Configuration.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Interfaces.html",
+      "title": "Interfaces de integração — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Interfaces.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Monitor/index.html",
+      "title": "Monitoração — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Monitor/index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Index.html",
+      "title": "Biblioteca dinâmica — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Index.html",
+      "title": "REST — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Websocket/Index.html",
+      "title": "WebSocket — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Websocket/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/GRPC/Index.html",
+      "title": "gRPC — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/GRPC/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/MRCP/Index.html",
+      "title": "MRCP — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/MRCP/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/TextFormat/Formatting.html",
+      "title": "Formatação — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/TextFormat/Formatting.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Appendices/Expansions.html",
+      "title": "Apêndice I – Expansão de caracteres para o português do Brasil — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Appendices/Expansions.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Appendices/Parameters.html",
+      "title": "Apêndice II – Parâmetros de configuração — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Appendices/Parameters.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/TextFormat/Considerations.html",
+      "title": "Boas práticas — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/TextFormat/Considerations.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/TextFormat/SSML.html",
+      "title": "Interpretador SSML — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/TextFormat/SSML.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Appendices/Licenses.html",
+      "title": "Apêndice IV – Licenças de software — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Appendices/Licenses.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Monitor/healthcheck.html",
+      "title": "API de Health Check — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Monitor/healthcheck.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/Appendices/ErrorCodes.html",
+      "title": "Apêndice III – Códigos de erro — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/Appendices/ErrorCodes.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Monitor/metrics.html",
+      "title": "API de Métricas — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Monitor/metrics.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_Initialize.html",
+      "title": "TTS_Initialize — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_Initialize.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/Index.html",
+      "title": "Programação em C/C++ — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/Index.html",
+      "title": "Interface de Programação — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/Instructions.html",
+      "title": "Instruções de uso — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/Instructions.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_Terminate.html",
+      "title": "TTS_Terminate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_Terminate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadPlugin.html",
+      "title": "TTS_LoadPlugin — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadPlugin.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_UnloadPlugin.html",
+      "title": "TTS_UnloadPlugin — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_UnloadPlugin.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadVoice.html",
+      "title": "TTS_LoadVoice — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadVoice.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_CreateSession.html",
+      "title": "TTS_CreateSession — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_CreateSession.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_ReleaseSession.html",
+      "title": "TTS_ReleaseSession — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_ReleaseSession.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_UnloadVoice.html",
+      "title": "TTS_UnloadVoice — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_UnloadVoice.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_TextToSpeech.html",
+      "title": "TTS_TextToSpeech — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_TextToSpeech.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetAudioLength.html",
+      "title": "TTS_GetAudioLength — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetAudioLength.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_CopyAudio.html",
+      "title": "TTS_CopyAudio — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_CopyAudio.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SaveAudio.html",
+      "title": "TTS_SaveAudio — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SaveAudio.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_TextToSpeechStream.html",
+      "title": "TTS_TextToSpeechStream — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_TextToSpeechStream.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetEngineInfo.html",
+      "title": "TTS_GetEngineInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetEngineInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetSessionInfo.html",
+      "title": "TTS_GetSessionInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetSessionInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetAudioInfo.html",
+      "title": "TTS_GetAudioInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetAudioInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetStringParameterLength.html",
+      "title": "TTS_GetStringParameterLength — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetStringParameterLength.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SetStringParameter.html",
+      "title": "TTS_SetStringParameter — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SetStringParameter.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetFloatParameter.html",
+      "title": "TTS_GetFloatParameter — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetFloatParameter.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetBooleanParameter.html",
+      "title": "TTS_GetBooleanParameter — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetBooleanParameter.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetStringParameter.html",
+      "title": "TTS_GetStringParameter — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetStringParameter.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SetFloatParameter.html",
+      "title": "TTS_SetFloatParameter — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SetFloatParameter.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_EnumerateVoices.html",
+      "title": "TTS_EnumerateVoices — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_EnumerateVoices.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_EnumerateEncoders.html",
+      "title": "TTS_EnumerateEncoders — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_EnumerateEncoders.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SetBooleanParameter.html",
+      "title": "TTS_SetBooleanParameter — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_SetBooleanParameter.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetLastError.html",
+      "title": "TTS_GetLastError — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_GetLastError.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadTemplate.html",
+      "title": "TTS_LoadTemplate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadTemplate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadTemplateFromString.html",
+      "title": "TTS_LoadTemplateFromString — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_LoadTemplateFromString.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_Free.html",
+      "title": "TTS_Free — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_Free.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_ValidateSSML.html",
+      "title": "TTS_ValidateSSML — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_ValidateSSML.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_ProcessMessage.html",
+      "title": "TTS_ProcessMessage — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_ProcessMessage.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_RegisterInterpretation.html",
+      "title": "TTS_RegisterInterpretation — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_RegisterInterpretation.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_UnloadTemplate.html",
+      "title": "TTS_UnloadTemplate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Native/NativeInterface/TTS_UnloadTemplate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/Index.html",
+      "title": "Programação em Java — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/Index.html",
+      "title": "Interface de Programação — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/Index.html",
+      "title": "Classe SynthesisEngine — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/Instructions.html",
+      "title": "Instruções de uso — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/Instructions.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/createSession.html",
+      "title": "createSession — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/createSession.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/unloadVoice.html",
+      "title": "unloadVoice — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/unloadVoice.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/ctor.html",
+      "title": "SynthesisEngine — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/ctor.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadVoice.html",
+      "title": "loadVoice — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadVoice.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadPlugin.html",
+      "title": "loadPlugin — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadPlugin.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/getEngineInfo.html",
+      "title": "getEngineInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/getEngineInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/unloadPlugin.html",
+      "title": "unloadPlugin — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/unloadPlugin.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/enumerateVoices.html",
+      "title": "enumerateVoices — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/enumerateVoices.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/unloadTemplate.html",
+      "title": "unloadTemplate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/unloadTemplate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadTemplate.html",
+      "title": "loadTemplate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadTemplate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadTemplateFromString.html",
+      "title": "loadTemplateFromString — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/loadTemplateFromString.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/enumerateEncoders.html",
+      "title": "enumerateEncoders — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/enumerateEncoders.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/validateSSML.html",
+      "title": "validateSSML — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/validateSSML.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/registerInterpretation.html",
+      "title": "registerInterpretation — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/registerInterpretation.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/processMessage.html",
+      "title": "processMessage — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisEngine/processMessage.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/Index.html",
+      "title": "Classe SynthesisSession — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setVolume.html",
+      "title": "setVolume — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setVolume.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getRate.html",
+      "title": "getRate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getRate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getVolume.html",
+      "title": "getVolume — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getVolume.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setRate.html",
+      "title": "setRate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setRate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setEnableSSML.html",
+      "title": "setEnableSSML — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setEnableSSML.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getPitch.html",
+      "title": "getPitch — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getPitch.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getEnableSSML.html",
+      "title": "getEnableSSML — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getEnableSSML.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setPitch.html",
+      "title": "setPitch — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setPitch.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getEncoderName.html",
+      "title": "getEncoderName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getEncoderName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setEncoderName.html",
+      "title": "setEncoderName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setEncoderName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getVoiceName.html",
+      "title": "getVoiceName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getVoiceName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setVoiceName.html",
+      "title": "setVoiceName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setVoiceName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setBeginSilence.html",
+      "title": "setBeginSilence — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setBeginSilence.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getEndSilence.html",
+      "title": "getEndSilence — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getEndSilence.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setEndSilence.html",
+      "title": "setEndSilence — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/setEndSilence.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getBeginSilence.html",
+      "title": "getBeginSilence — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getBeginSilence.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/textToSpeech.html",
+      "title": "textToSpeech — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/textToSpeech.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/saveAudio.html",
+      "title": "saveAudio — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/saveAudio.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/textToSpeechStream.html",
+      "title": "textToSpeechStream — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/textToSpeechStream.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getAudio.html",
+      "title": "getAudio — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getAudio.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getSessionInfo.html",
+      "title": "getSessionInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getSessionInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/release.html",
+      "title": "release — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/release.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getAudioInfo.html",
+      "title": "getAudioInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisSession/getAudioInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/Index.html",
+      "title": "Classe SynthesisException — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisListener/Index.html",
+      "title": "Classe SynthesisListener — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisListener/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/getMessage.html",
+      "title": "getMessage — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/getMessage.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/getCode.html",
+      "title": "getCode — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/getCode.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/getSubCode.html",
+      "title": "getSubCode — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisException/getSubCode.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/Index.html",
+      "title": "Classe VoiceInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisListener/receivedAudio.html",
+      "title": "receivedAudio — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SynthesisListener/receivedAudio.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getName.html",
+      "title": "getName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getFileName.html",
+      "title": "getFileName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getFileName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getAge.html",
+      "title": "getAge — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getAge.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getFileSize.html",
+      "title": "getFileSize — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getFileSize.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getGender.html",
+      "title": "getGender — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getGender.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getMemorySize.html",
+      "title": "getMemorySize — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getMemorySize.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getLanguage.html",
+      "title": "getLanguage — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/VoiceInfo/getLanguage.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/Index.html",
+      "title": "Classe SessionInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/getVoiceName.html",
+      "title": "getVoiceName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/getVoiceName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/getSynthesisCount.html",
+      "title": "getSynthesisCount — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/getSynthesisCount.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/getSynthesisTime.html",
+      "title": "getSynthesisTime — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/SessionInfo/getSynthesisTime.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/Index.html",
+      "title": "Classe EngineInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getMaxSessions.html",
+      "title": "getMaxSessions — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getMaxSessions.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getVersion.html",
+      "title": "getVersion — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getVersion.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getCurrentSessions.html",
+      "title": "getCurrentSessions — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getCurrentSessions.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getCustomerName.html",
+      "title": "getCustomerName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getCustomerName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getOperationState.html",
+      "title": "getOperationState — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getOperationState.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getRemainingTime.html",
+      "title": "getRemainingTime — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getRemainingTime.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getCommunicationErrors.html",
+      "title": "getCommunicationErrors — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getCommunicationErrors.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getLicenseServerURI.html",
+      "title": "getLicenseServerURI — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getLicenseServerURI.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getSynthesisTime.html",
+      "title": "getSynthesisTime — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getSynthesisTime.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getSynthesisCount.html",
+      "title": "getSynthesisCount — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EngineInfo/getSynthesisCount.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getDuration.html",
+      "title": "getDuration — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getDuration.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getLength.html",
+      "title": "getLength — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getLength.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getBitsPerSample.html",
+      "title": "getBitsPerSample — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getBitsPerSample.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/Index.html",
+      "title": "Classe AudioInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getChannels.html",
+      "title": "getChannels — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getChannels.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/Index.html",
+      "title": "Classe EncoderInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getSampleRate.html",
+      "title": "getSampleRate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/AudioInfo/getSampleRate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getName.html",
+      "title": "getName — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getName.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getCodec.html",
+      "title": "getCodec — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getCodec.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getDescription.html",
+      "title": "getDescription — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getDescription.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getSampleRate.html",
+      "title": "getSampleRate — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getSampleRate.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getBitsPerSample.html",
+      "title": "getBitsPerSample — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getBitsPerSample.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getFlags.html",
+      "title": "getFlags — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getFlags.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getChannels.html",
+      "title": "getChannels — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/EncoderInfo/getChannels.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/InterpretedListener/Index.html",
+      "title": "Classe InterpretedListener — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/InterpretedListener/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/InterpretedListener/callback.html",
+      "title": "callback — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/InterpretedListener/callback.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestTextToSpeechV1.html",
+      "title": "Synthesize — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestTextToSpeechV1.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/InterpretedListener/ctor.html",
+      "title": "InterpretedListener — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Java/JavaInterface/InterpretedListener/ctor.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/IndexV1.html",
+      "title": "Versão 1 — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/IndexV1.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Engine/Template/Index.html",
+      "title": "Templates — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Engine/Template/Index.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestEngineInfo.html",
+      "title": "EngineInfo — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestEngineInfo.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestEncoders.html",
+      "title": "Encoders — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestEncoders.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/IndexV2.html",
+      "title": "Versão 2 — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/IndexV2.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestDownloadV1.html",
+      "title": "Download — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestDownloadV1.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestVoices.html",
+      "title": "Voices — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestVoices.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestSynthesize.html",
+      "title": "Synthesize — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestSynthesize.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestSynthesizeGet.html",
+      "title": "Synthesize (GET) — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestSynthesizeGet.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestSynthesizeSSML.html",
+      "title": "Synthesize SSML — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/Rest/Methods/RestSynthesizeSSML.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/GRPC/Synthesize.html",
+      "title": "Synthesize — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/GRPC/Synthesize.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/GRPC/messages.html",
+      "title": "Mensagens — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/GRPC/messages.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/GRPC/GetEncoders.html",
+      "title": "GetEncoders — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/GRPC/GetEncoders.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/ProgrammingGuide/GRPC/GetVoices.html",
+      "title": "GetVoices — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/ProgrammingGuide/GRPC/GetVoices.md",
+      "depth": 1,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Installation/InstallServer.html",
+      "title": "Instalação do Servidor — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Installation/InstallServer.md",
+      "depth": 2,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/_downloads/4ebd433df5450c6aa5675b7bd83bf6da/SynthesizeService.proto",
+      "title": "",
+      "file": "",
+      "depth": 2,
+      "status": "error",
+      "detail": "non-HTML content (unknown)"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Installation/Protection.html",
+      "title": "Mecanismo de Proteção — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Installation/Protection.md",
+      "depth": 2,
+      "status": "skipped",
+      "detail": "exists"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/tts/docs/latest/InstallationGuide/Installation/Install.html",
+      "title": "Instalação da Engine — Documentação Texto Fala 26.5.0",
+      "file": "crawl_output/cpqd_tts_latest/tts/docs/latest/InstallationGuide/Installation/Install.md",
+      "depth": 2,
+      "status": "skipped",
+      "detail": "exists"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"question": "O que é a Transcrição de Diálogos (TRD) do CPQD?", "answer": "A TRD é a solução do CPQD voltada à transcrição de diálogos a partir de áudio.", "source_url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/index.html", "title": "Transcrição de Diálogos — Documentação"}
+{"question": "A TRD possui API REST para integração?", "answer": "Sim, a TRD disponibiliza uma API REST para integração de aplicações.", "source_url": "https://speechweb.cpqd.com.br/trd/docs/3.13.0/api_rest/index.html", "title": "API REST — Documentação Transcrição de Diálogos"}

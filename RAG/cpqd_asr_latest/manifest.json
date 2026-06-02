@@ -1,0 +1,773 @@
+{
+  "seeds": [
+    "https://speechweb.cpqd.com.br/asr/docs/latest/index.html"
+  ],
+  "scope": "prefix",
+  "total": 95,
+  "saved": 92,
+  "skipped": 0,
+  "errors": 3,
+  "markdownify": true,
+  "pages": [
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/index.html",
+      "title": "Reconhecimento de Fala — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/index.md",
+      "depth": 0,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/get_started/index.html",
+      "title": "Guia Inicial — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/get_started/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/index.html",
+      "title": "Configuração — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/logs/index.html",
+      "title": "Logs do sistema — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/logs/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/index.html",
+      "title": "Instalação — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/monitor/index.html",
+      "title": "Monitoração — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/monitor/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_websocket/index.html",
+      "title": "API WebSocket — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_websocket/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/index.html",
+      "title": "Guia do Usuário — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_rest/index.html",
+      "title": "API REST — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_rest/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_mrcp/index.html",
+      "title": "API MRCP — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_mrcp/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_grpc/index.html",
+      "title": "API GRPC — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_grpc/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/glossary.html",
+      "title": "Termos e Definições — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/glossary.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/error_codes.html",
+      "title": "Códigos de erro — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/error_codes.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/get_started/asr_intro.html",
+      "title": "Reconhecimento de fala — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/get_started/asr_intro.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/textify.html",
+      "title": "Formatação de texto — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/textify.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/release_modelos.html",
+      "title": "Release de Modelos — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/release_modelos.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/release_notes.html",
+      "title": "Release Notes — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/release_notes.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/get_started/apps.html",
+      "title": "Desenvolvimento de aplicações — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/get_started/apps.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/get_started/prod_overview.html",
+      "title": "Visão geral do produto — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/get_started/prod_overview.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/overview.html",
+      "title": "Componentes principais — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/overview.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/get_started/features.html",
+      "title": "Resumo dos recursos — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/get_started/features.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/system_dirs.html",
+      "title": "Diretórios do sistema — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/system_dirs.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/index.html",
+      "title": "Instalação dos componentes — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/requirements.html",
+      "title": "Requisitos para instalação — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/requirements.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/asr_license.html",
+      "title": "Licença do ASR — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/asr_license.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/start_server.html",
+      "title": "Iniciar servidor — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/start_server.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_info.html",
+      "title": "Verificar instalação — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_info.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_script.html",
+      "title": "Instalação pelo script — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_script.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/test_server.html",
+      "title": "Testar servidor — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/test_server.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/restart_server.html",
+      "title": "Reiniciar servidor — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/restart_server.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/stop_server.html",
+      "title": "Parar servidor — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/stop_server.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/config_boot.html",
+      "title": "Iniciar no boot da máquina — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/config_boot.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/config_restart.html",
+      "title": "Reiniciar após falha — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/config_restart.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/load_balance.html",
+      "title": "Balanceamento de carga — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/load_balance.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/how_to.html",
+      "title": "Como configurar? — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/how_to.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/recog.html",
+      "title": "Reconhecimento — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/recog.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/endpointer.html",
+      "title": "Detecção de fala — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/endpointer.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/log_engine.html",
+      "title": "Log do motor ASR — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/log_engine.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/log_server.html",
+      "title": "Log do servidor ASR — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/log_server.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/license.html",
+      "title": "Licença — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/license.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/tuning.html",
+      "title": "Tuning log — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/tuning.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/config_asr/session_timeout.html",
+      "title": "Timeout WebSocket — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/config_asr/session_timeout.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/logs/service.html",
+      "title": "Log do serviço — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/logs/service.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/logs/server.html",
+      "title": "Log do servidor — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/logs/server.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/logs/engine.html",
+      "title": "Log de reconhecimento — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/logs/engine.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/monitor/healthcheck.html",
+      "title": "API de health check — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/monitor/healthcheck.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/starting.html",
+      "title": "Iniciando — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/starting.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/monitor/metrics.html",
+      "title": "API de métricas — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/monitor/metrics.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/integration.html",
+      "title": "Integração com o ASR — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/integration.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/diarization.html",
+      "title": "Usando a Diarização — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/diarization.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/classifiers.html",
+      "title": "Usando classificadores — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/classifiers.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/slm_use.html",
+      "title": "Usando fala livre — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/slm_use.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/input_audio.html",
+      "title": "Áudio de entrada — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/input_audio.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/continuous_mode.html",
+      "title": "Modo contínuo — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/continuous_mode.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_dev/index.html",
+      "title": "Escrevendo gramáticas — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_dev/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/index.html",
+      "title": "Usando gramáticas — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/index.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_websocket/protocol.html",
+      "title": "Protocolo — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_websocket/protocol.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_websocket/access.html",
+      "title": "Acesso — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_websocket/access.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_websocket/continuous_mode.html",
+      "title": "Modo assíncrono — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_websocket/continuous_mode.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_websocket/ws_codes.html",
+      "title": "Códigos do WebSocket — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_websocket/ws_codes.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_websocket/messages.html",
+      "title": "Mensagens — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_websocket/messages.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_rest/protocol.html",
+      "title": "Protocolo — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_rest/protocol.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_rest/continuous_mode.html",
+      "title": "Modo contínuo — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_rest/continuous_mode.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_rest/access.html",
+      "title": "Acesso — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_rest/access.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_rest/methods.html",
+      "title": "Métodos — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_rest/methods.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_grpc/asynchronous_mode.html",
+      "title": "Modo Assíncrono — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_grpc/asynchronous_mode.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_grpc/protocol.html",
+      "title": "Protocolo — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_grpc/protocol.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_grpc/synchronous_mode.html",
+      "title": "Modo síncrono — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_grpc/synchronous_mode.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/api_grpc/access.html",
+      "title": "Acesso — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/api_grpc/access.md",
+      "depth": 1,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/server.html",
+      "title": "Instalação do servidor de reconhecimento — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/server.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/acoustic_model.html",
+      "title": "Instalação do modelo acústico — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/acoustic_model.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/engine.html",
+      "title": "Instalação do motor de reconhecimento — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/engine.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/preparation.html",
+      "title": "Procedimentos iniciais — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/preparation.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/diarization_install.html",
+      "title": "Instalação da diarização — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/diarization_install.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/builtin_grammar.html",
+      "title": "Instalação das gramáticas builtin — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/builtin_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/lang_model.html",
+      "title": "Instalação do modelo para fala livre — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/lang_model.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/classifiers.html",
+      "title": "Instalação dos classificadores — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/classifiers.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/install_guide/install_procedure/next_actions.html",
+      "title": "Próximas ações — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/install_guide/install_procedure/next_actions.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/classifiers/emotion_class.html",
+      "title": "EMOTION CLASS — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/classifiers/emotion_class.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/classifiers/gender_scores.html",
+      "title": "GENDER SCORES — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/classifiers/gender_scores.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_dev/sema.html",
+      "title": "Interpretação semântica — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_dev/sema.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/classifiers/age_scores.html",
+      "title": "AGE SCORES — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/classifiers/age_scores.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/local_grammar.html",
+      "title": "Gramáticas Locais — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/local_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/srgs_grammar.html",
+      "title": "Formato SRGS — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/srgs_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/compiled_grammar.html",
+      "title": "Gramáticas pré-compiladas — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/compiled_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/remote_grammar.html",
+      "title": "Gramáticas Remotas — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/remote_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/inline_grammar.html",
+      "title": "Gramáticas Inline — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/inline_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/builtin_grammar.html",
+      "title": "Gramáticas Builtin — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/builtin_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/testing_grammar.html",
+      "title": "Testando uma gramática — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/testing_grammar.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_use/grammar_performance.html",
+      "title": "Desempenho — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_use/grammar_performance.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/_downloads/e91de8d25bd0a2219f77c2c15b1df3bc/RecognizeService.proto",
+      "title": "",
+      "file": "",
+      "depth": 2,
+      "status": "error",
+      "detail": "non-HTML content (unknown)"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_dev/syntax.html",
+      "title": "Sintaxe e recursos disponíveis — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_dev/syntax.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_dev/lexicons.html",
+      "title": "Trabalhando com léxicos — Documentação Reconhecimento de Fala 3.6.1",
+      "file": "asr/docs/latest/user_guide/grammar_dev/lexicons.md",
+      "depth": 2,
+      "status": "ok",
+      "detail": ""
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/_downloads/3a0d531abdb18610c5b245185d93dd32/docker-compose.yml",
+      "title": "",
+      "file": "",
+      "depth": 3,
+      "status": "error",
+      "detail": "non-HTML content (unknown)"
+    },
+    {
+      "url": "https://speechweb.cpqd.com.br/asr/docs/latest/user_guide/grammar_dev/lexicos-e-pronuncias-das-palavras",
+      "title": "",
+      "file": "",
+      "depth": 3,
+      "status": "error",
+      "detail": "HTTP 404"
+    }
+  ]
+}
